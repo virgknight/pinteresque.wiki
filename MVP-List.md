@@ -23,15 +23,15 @@ Pinter-esque is a clone of Pinterest, an image-sharing application in which user
 * Pins are individual images/gifs/videos with short text descriptions that are associated with a user and/or a board
 * Users can create, save, edit, and delete boards and pins
 
-### 5. Follows (2 days)
-* Users can follow or unfollow other users or other users' individual boards
-* Users will receive notifications when a followed user creates or saves a pin, or if a pin is created/saved to a followed board
-* Users can visit followed users' profiles from the Following list
-
-### 6. Discover Feed on homepage (3 days)
+### 5. Discover Feed on homepage (3 days)
 * Discover feed will display a collection of images from followed users/boards and "recommended" images based on follow activity
 * Users can click an image from the feed to view its info
 * Users can save an image via a save button presented on hover and while viewing its info after clicking it
+
+### 6. Follows (2 days)
+* Users can follow or unfollow other users or other users' individual boards
+* Users will receive notifications when a followed user creates or saves a pin, or if a pin is created/saved to a followed board
+* Users can visit followed users' profiles from the Following list
 
 ### 7. Production README (0.5 days)
 
