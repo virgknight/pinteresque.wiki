@@ -51,24 +51,14 @@
 * index on `[board_id, pin_id], unique: true`
 * index on `pin_id` 
 
-## `user-follows`
+## `follows`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `follower_id` | integer   | not null, indexed, foreign key |
-| `followed_id` | integer   | not null, indexed, foreign key |
+| `follow_type` | string    | not null, indexed              |
+| `follow_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* index on `[follower_id, followed_id], unique: true`
-* `follower_id` and `followed_id` both reference `users` table
-
-## `board-follows`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `board_id`    | integer   | not null, indexed, foreign key |
-| `follower_id` | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-* index on `[board_id, follower_id], unique: true`
-* `follower_id` references `users` table
+* index on `[follow_type, follow_id]`
+* polymorphic association: `follow_type`/`follow_id` can reference a follow on either a `board` or a `user`
