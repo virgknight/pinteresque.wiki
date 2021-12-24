@@ -35,7 +35,7 @@
 | `owner_id`         | integer   | not null, indexed, foreign key |
 | `title`            | string    | not null                       |
 | `alt_text`         | text      |                                |
-| `destination_link` | string    |                                |
+| `image_url`        | string    |                                |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * index on `owner_id` (references `users` table)
