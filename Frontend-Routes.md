@@ -15,6 +15,7 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
+
 Note: Pinterest offers next to no functionality to non-logged in users, so very little is needed.
 
 ## If logged in:
