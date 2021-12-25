@@ -5,3 +5,4 @@ Welcome to the Pinter-esque wiki!
 * [Database Schema](https://github.com/virgknight/pinteresque/wiki/Schema)
 * [Sample State](https://github.com/virgknight/pinteresque/wiki/Sample-State)
 * [Backend Routes](https://github.com/virgknight/pinteresque/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/virgknight/pinteresque/wiki/Frontend-Routes)
