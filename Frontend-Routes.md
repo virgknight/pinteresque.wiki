@@ -39,15 +39,15 @@ Note: Pinterest offers next to no functionality to non-logged in users, so very 
   * `BoardsIndex`
     * `BoardsIndexItem`
   * `CreateBoardButton`
-*`/:userid/:boardid`
+* `/:userid/:boardid`
   * `BoardDisplay`
   * `EditBoardForm` for board belonging to logged in user only
-*`/boards/new`
+* `/boards/new`
   * `BoardForm`
-*`pins/:pinid`
+* `pins/:pinid`
   * `PinDisplay`
   * `EditPinForm` for pin belonging to logged in user only
-*`pins/new`
+* `pins/new`
   * `PinForm`
 
 ## Modals
