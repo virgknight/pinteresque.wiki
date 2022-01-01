@@ -90,8 +90,7 @@
         currentUserId: 1
     },
     errors: {
-        login: ["Sorry, these credentials do not match an existing account"],
-        signup: ["This field cannot be blank"],
+        session: ["Sorry, these credentials do not match an existing account"],
         newboard: ["Please enter a title for this board."]
     }
 }
