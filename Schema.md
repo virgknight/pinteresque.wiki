@@ -40,6 +40,7 @@
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * index on `owner_id` (references `users` table)
+* corresponding image will be managed via AWS ActiveStorage association
 
 ## `boards-pins`
 | column name  | data type | details                        |
