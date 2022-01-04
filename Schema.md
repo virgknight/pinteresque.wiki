@@ -6,11 +6,12 @@
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `username`        | string    | not null, indexed, unique |
-| `first_name`      | string    | not null                  |
-| `last_name`       | string    | not null                  |
+| `first_name`      | string    |                           |
+| `last_name`       | string    |                           |
 | `short_bio`       | text      |                           |
 | `pronouns`        | string    |                           |
 | `display_name`    | string    |                           |
+| `age`             | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `email, unique: true`
