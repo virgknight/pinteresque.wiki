@@ -10,11 +10,13 @@
 | `last_name`       | string    | not null                  |
 | `short_bio`       | text      |                           |
 | `pronouns`        | string    |                           |
+| `display_name`    | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * index on `username, unique: true`
+* `display_name` is used internally for design purposes- it is set to first name/last name if provided, otherwise username
 
 ## `boards`
 | column name   | data type | details                        |
@@ -35,7 +37,6 @@
 | `owner_id`         | integer   | not null, indexed, foreign key |
 | `title`            | string    | not null                       |
 | `alt_text`         | text      |                                |
-| `image_url`        | string    |                                |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * index on `owner_id` (references `users` table)
