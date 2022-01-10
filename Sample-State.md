@@ -82,7 +82,6 @@
         }
     },
     ui: {
-        loading: false,
         modal: false, // will be set to modal class if modal is being displayed
         night_mode: false // allows user to toggle color scheme
     },
@@ -91,7 +90,9 @@
     },
     errors: {
         session: ["Sorry, these credentials do not match an existing account"],
-        newboard: ["Please enter a title for this board."]
+        users: ["Please do not update the demo user"],
+        pins: ["Title cannot be blank"],
+        boards: ["Please enter a name for this board."]
     }
 }
 ```
