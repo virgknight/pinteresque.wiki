@@ -1,4 +1,4 @@
-Welcome to the Pinter-esque wiki!
+Welcome to the Pinteresque wiki!
 
 # Design Docs
 * [MVP List](https://github.com/virgknight/pinteresque/wiki/MVP-List)
