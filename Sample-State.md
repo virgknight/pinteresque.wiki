@@ -11,21 +11,15 @@
                 first_name: "Lena",
                 last_name: "Knight",
                 short_bio: "best dog ever",
+                display_name: "Lena Knight",
                 pronouns: "she/her"
             },
-            // When the current user sees or saves another user's pin without navigating to their profile, they would only see this data
+            // When the current user views another user's pin, board, or profile, they can see this info
             2: {
                 id: 2,
-                first_name: "Mattis",
-                last_name: "Baker"
-            },
-            // When the current user navigates to another user's profile, they would see this data (note: email is not included!)
-            3: {
-                id: 3,
-                username: "starky",
-                first_name: "Stark",
-                last_name: "Chopra",
-                short_bio: "huskies rule!",
+                display_name: "Mattis Baker",
+                username: "mattis",
+                short_bio: "bulldogs rule!",
                 pronouns: "he/him"
             }
         },
@@ -48,10 +42,10 @@
         pins: {
             1: {
                 id: 1,
-                owner_id: 3,
+                owner_id: 2,
                 title: "Fire Hydrant",
                 alt_text: "",
-                image_url: "https://static.athome.com/images/w_800,h_800,c_pad,f_auto,fl_lossy,q_auto/v1632314537/p/124263178/21.25in.-resin-fire-hydrant.jpg"
+                photoUrl: "https://static.athome.com/images/w_800,h_800,c_pad,f_auto,fl_lossy,q_auto/v1632314537/p/124263178/21.25in.-resin-fire-hydrant.jpg"
             }
         },
         boards_pins: {
@@ -69,21 +63,20 @@
         follows: {
             1: {
                 id: 1,
-                follower_id: 3,
-                follow_type: "users",
-                follow_id: 1
+                follower_id: 2,
+                followable_type: "User",
+                followable_id: 1
             },
             2: {
                 id: 2,
                 follower_id: 1,
-                follow_type: "boards",
-                follow_id: 1
+                followable_type: "Board",
+                followable_id: 1
             }
         }
     },
     ui: {
-        modal: false, // will be set to modal class if modal is being displayed
-        night_mode: false // allows user to toggle color scheme
+        notification: null, // set to a string like "user followed" or "pin deleted" to flash an appropriate notification message
     },
     session: {
         currentUserId: 1
