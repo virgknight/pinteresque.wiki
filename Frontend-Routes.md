@@ -51,6 +51,4 @@ Note: Pinterest offers next to no functionality to non-logged in users, so very 
   * `PinForm`
 
 ## Modals
-* Sign up
-* Login
-* New Board
+* Notification
