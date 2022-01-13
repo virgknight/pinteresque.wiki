@@ -59,9 +59,9 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `follower_id` | integer   | not null, indexed, foreign key |
-| `follow_type` | string    | not null, indexed              |
-| `follow_id`   | integer   | not null, indexed, foreign key |
+| `followable_type` | string    | not null, indexed              |
+| `followable_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* index on `[follow_type, follow_id]`
-* polymorphic association: `follow_type`/`follow_id` can reference a follow on either a `board` or a `user`
+* index on `[followable_type, followable_id]`
+* polymorphic association: `followable_type`/`followable_id` can reference a follow on either a `board` or a `user`
